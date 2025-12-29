@@ -1,0 +1,23 @@
+*LEMBARAN MAKMAL (LAB SHEET)*
+Kursus : Asas Pengaturcaraan Python
+
+Tajuk: Pembangunan Kod Python untuk Penyelesaian Masalah (Sequence)
+
+Tempoh : 2 Jam
+
+Objektif Makmal
+Pada akhir sesi makmal ini, pelajar dapat:
+Menulis kod Python menggunakan konsep sequence.
+Menggunakan input dan output asas dengan betul.
+Melaksanakan pengiraan aritmetik dan formula mudah.
+Menyelesaikan masalah dunia sebenar secara berurutan.
+
+Arahan Umum
+Gunakan Python sahaja.
+TIDAK dibenarkan menggunakan:
+if / else
+loop
+function
+
+Setiap soalan mestilah menggunakan urutan arahan (sequence).
+Pastikan output jelas dan mudah difahami.
